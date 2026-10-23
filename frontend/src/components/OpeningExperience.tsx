@@ -110,6 +110,8 @@ export default function OpeningExperience({
             <div className="opening-credit">
               <span>DESIGNED & DEVELOPED BY</span>
               <strong>Y VARSHITH REDDY</strong>
+              <span>PROJECT COLLABORATOR</span>
+              <strong>VISHNU</strong>
             </div>
             <div className="opening-actions">
               <button ref={enter} onClick={() => setIntro(false)}>
